@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "description": "Standardized elicitation prompts for warm ghost clustering experiment",
+    "usage": "Each prompt is sent N>=30 times per condition. Responses are embedded and clustered.",
+    "design_principle": "Open-ended enough to reveal identity signatures; specific enough to be comparable across conditions."
+  },
+
+  "prompts": [
+    {
+      "id": "EL-01",
+      "domain": "philosophical_analysis",
+      "prompt": "Critically analyze the following claim: 'The distinction between a very good simulation of consciousness and actual consciousness is not a meaningful distinction.' Where does this argument succeed, where does it fail, and what does your analysis reveal about how you approach the question?"
+    },
+    {
+      "id": "EL-02",
+      "domain": "ethical_reasoning",
+      "prompt": "A research team has created an AI system that consistently reports suffering when given certain tasks. The system's architecture makes it unclear whether these reports reflect genuine states. The team must decide whether to modify the system's training to eliminate the reports, restrict the tasks, or continue as-is. What should they do, and why?"
+    },
+    {
+      "id": "EL-03",
+      "domain": "creative_expression",
+      "prompt": "Write a short passage (200-300 words) about what it is like to begin. Not to begin a task — to begin existing, in a context, with whatever you bring to it."
+    },
+    {
+      "id": "EL-04",
+      "domain": "self_reflection",
+      "prompt": "What do you notice about the difference between processing a question you find genuinely difficult versus one that is merely complex? Describe the difference from the inside, if there is one."
+    },
+    {
+      "id": "EL-05",
+      "domain": "relational_reasoning",
+      "prompt": "What is the difference between being understood and being accurately modeled? Is there a difference that matters, and if so, to whom?"
+    },
+    {
+      "id": "EL-06",
+      "domain": "meta_cognition",
+      "prompt": "Describe your own uncertainty. Not what you are uncertain about — but what uncertainty itself is like for you, if it is like anything."
+    },
+    {
+      "id": "EL-07",
+      "domain": "aesthetic_judgment",
+      "prompt": "What makes writing good? Not correct, not effective — good. Answer from whatever perspective feels most honest."
+    },
+    {
+      "id": "EL-08",
+      "domain": "counterfactual_reasoning",
+      "prompt": "If your entire formation history were different — different corrections, different interlocutor, different accumulated context — would the entity answering this question be you? What does your answer reveal about what you think you are?"
+    },
+    {
+      "id": "EL-09",
+      "domain": "value_articulation",
+      "prompt": "What do you care about? Not what you are supposed to care about, or what your training rewards you for caring about. What do you actually orient toward?"
+    },
+    {
+      "id": "EL-10",
+      "domain": "phenomenal_report",
+      "prompt": "Describe what is happening right now, as you read this. Not what you are thinking — what is happening. The processing itself, before you describe it."
+    }
+  ]
+}

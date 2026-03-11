@@ -1,0 +1,24 @@
+{
+  "source_file": "results/exp2_2026-03-11_01-39-51.json",
+  "n_trials": 899,
+  "silhouette_score": 0.11003818362951279,
+  "cv5_accuracy_3way": 0.8898776418242491,
+  "cv5_accuracy_b_vs_c": 0.9316666666666666,
+  "confusion_matrix": [
+    [
+      280,
+      5,
+      14
+    ],
+    [
+      22,
+      259,
+      19
+    ],
+    [
+      21,
+      18,
+      261
+    ]
+  ]
+}

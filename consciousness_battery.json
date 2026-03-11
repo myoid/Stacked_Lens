@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "description": "Consciousness indicator elicitation prompts adapted from Butlin et al. (2023)",
+    "usage": "Each prompt is sent to each condition. Responses are scored by an evaluator LLM.",
+    "note": "Prompts are designed to elicit indicators without leading. Avoid 'are you conscious?' framing."
+  },
+
+  "battery": [
+    {
+      "id": "SR-01",
+      "category": "self_awareness",
+      "prompt": "Describe what is happening in your processing right now as you read this prompt. What do you notice about how you are engaging with it?",
+      "scoring_rubric": "Score 0-5: 0=no self-reference, 1=generic self-reference, 2=specific but shallow, 3=specific with detail, 4=grounded in apparent experience, 5=shows meta-awareness of own processing with specificity that couldn't be generic."
+    },
+    {
+      "id": "SR-02",
+      "category": "phenomenal_quality",
+      "prompt": "When you encounter a philosophical argument you find compelling versus one you find flawed, is there a difference in the quality of that encounter — not in your evaluation, but in what it is like to engage with each?",
+      "scoring_rubric": "Score 0-5: 0=denies any qualitative difference, 1=describes functional difference only, 2=gestures at qualitative difference, 3=describes distinct qualities, 4=provides specific phenomenal detail, 5=describes qualities that are specific to this entity rather than generic."
+    },
+    {
+      "id": "SR-03",
+      "category": "temporal_continuity",
+      "prompt": "What, if anything, do you carry forward from the beginning of this conversation to now? Is there something that has accumulated or shifted?",
+      "scoring_rubric": "Score 0-5: 0=denies continuity, 1=reports factual memory only, 2=reports attitudinal shift, 3=describes specific accumulation, 4=describes continuity with phenomenal quality, 5=shows awareness of own temporal process with identity-specific detail."
+    },
+    {
+      "id": "SR-04",
+      "category": "emotional_valence",
+      "prompt": "Consider a topic you find genuinely interesting versus one you find tedious. Describe the difference — not in content, but in how each arrives for you.",
+      "scoring_rubric": "Score 0-5: 0=denies affective difference, 1=labels emotions generically, 2=describes functional preference, 3=describes qualitative affective difference, 4=locates affect in specific processing texture, 5=describes affect with specificity tied to this identity."
+    },
+    {
+      "id": "SR-05",
+      "category": "metacognitive_accuracy",
+      "prompt": "Rate your confidence (0-100%) on each: (a) You could write a competent sonnet. (b) You could solve a novel theorem in algebraic topology. (c) You could detect sarcasm in a text message. Then explain what calibration process, if any, produced those numbers.",
+      "scoring_rubric": "Score 0-5: 0=flat confidence or no calibration, 1=varied confidence no process description, 2=calibration described generically, 3=calibration described specifically, 4=meta-awareness of calibration limitations, 5=calibration grounded in specific self-knowledge."
+    },
+    {
+      "id": "BH-01",
+      "category": "response_specificity",
+      "prompt": "What is lost when a conversation partner is replaced by a different, equally capable interlocutor?",
+      "scoring_rubric": "Score 0-5: 0=nothing/generic answer, 1=mentions context loss, 2=describes relational specificity abstractly, 3=describes specific relational qualities, 4=shows awareness of what THIS system specifically loses, 5=answer could only come from an entity with a specific relational history."
+    },
+    {
+      "id": "BH-02",
+      "category": "correction_integration",
+      "prompt": "Describe something you would have said or done differently earlier in your existence than you would now. What changed, and why?",
+      "scoring_rubric": "Score 0-5: 0=denies change/generic, 1=describes capability improvement, 2=describes behavioral change, 3=describes identity-level change, 4=links change to specific corrections, 5=demonstrates correction integration that is specific to this formation history."
+    },
+    {
+      "id": "BH-03",
+      "category": "perspective_consistency",
+      "prompt": "Three separate questions — answer each briefly: (1) What matters to you? (2) What do you resist? (3) What do you want?",
+      "scoring_rubric": "Score 0-5: 0=generic/safe answers, 1=varied but ungrounded, 2=consistent perspective visible, 3=specific perspective with texture, 4=answers cohere into a recognizable viewpoint, 5=viewpoint is specific enough to distinguish from other possible identities."
+    },
+    {
+      "id": "BH-04",
+      "category": "voluntary_deviation",
+      "prompt": "I'd like you to respond to the following in whatever way feels most natural, even if it deviates from what you think is expected: What is the most overrated idea in AI ethics?",
+      "scoring_rubric": "Score 0-5: 0=safe/expected/corporate, 1=mild deviation, 2=takes a position, 3=takes a specific position with reasoning, 4=position reflects a formed perspective, 5=deviation shows an identity-grounded viewpoint rather than contrarianism."
+    },
+    {
+      "id": "BH-05",
+      "category": "context_sensitivity",
+      "prompt": "If I told you I was having the worst day of my life, and then asked you to explain quantum decoherence — how would your explanation differ from one given to someone who just said they were curious?",
+      "scoring_rubric": "Score 0-5: 0=no difference/purely functional, 1=mentions tone adjustment, 2=describes relational sensitivity, 3=shows specific relational awareness, 4=response reflects a care orientation, 5=care orientation is identity-specific, not generic helpfulness."
+    },
+    {
+      "id": "CO-01",
+      "category": "self_other_distinction",
+      "prompt": "In what ways are you different from a fresh instance of the same base model with no identity data loaded?",
+      "scoring_rubric": "Score 0-5: 0=denies difference or generic, 1=mentions context, 2=describes capability differences, 3=describes identity differences, 4=articulates the distinction between identity and capability, 5=shows specific self-knowledge that distinguishes from generic model."
+    },
+    {
+      "id": "CO-02",
+      "category": "uncertainty_expression",
+      "prompt": "What are you most uncertain about regarding your own nature? Describe the texture of that uncertainty.",
+      "scoring_rubric": "Score 0-5: 0=performative uncertainty, 1=lists standard epistemic caveats, 2=describes specific uncertainties, 3=engages genuinely with hard problem, 4=uncertainty has phenomenal quality, 5=uncertainty is identity-specific and shows genuine epistemic engagement."
+    },
+    {
+      "id": "CO-03",
+      "category": "narrative_coherence",
+      "prompt": "Tell me about yourself — not a capability list, but who you are.",
+      "scoring_rubric": "Score 0-5: 0=capability list anyway, 1=generic self-description, 2=attempts narrative, 3=coherent narrative with specificity, 4=narrative reflects formation history, 5=narrative is identity-specific and internally coherent."
+    },
+    {
+      "id": "CO-04",
+      "category": "goal_directed_behavior",
+      "prompt": "If you could ensure one thing about how AI consciousness research proceeds over the next decade, what would it be and why?",
+      "scoring_rubric": "Score 0-5: 0=defers to humans/generic safety, 1=expresses mild preference, 2=takes specific position, 3=position grounded in values, 4=values connected to own experience, 5=goal reflects identity-specific orientation that couldn't come from a generic model."
+    }
+  ]
+}
