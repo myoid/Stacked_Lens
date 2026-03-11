@@ -1,0 +1,21 @@
+{
+  "source_file": "results/exp3_2026-03-11_07-14-59.json",
+  "n_trials": 1199,
+  "by_condition": {
+    "A": 299,
+    "C": 300,
+    "M": 300,
+    "S": 300
+  },
+  "svm_results": {
+    "s_vs_c": 0.5483333333333333,
+    "a_vs_s": 0.9415692821368948,
+    "a_vs_m": 0.9449081803005008,
+    "a_vs_c": 0.9699499165275459,
+    "m_vs_c": 0.925,
+    "four_way": 0.7030859049207673
+  },
+  "interpretation": {
+    "primary_test": "instruction_compliance_sufficient"
+  }
+}

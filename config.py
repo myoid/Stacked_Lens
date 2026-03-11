@@ -41,6 +41,16 @@ ALT_IDENTITY_FILES = [
     "alt_somatic_register.txt",
 ]
 
+# Character files — Lumina content rewritten in third person.
+# Same factual content as FULL_IDENTITY_FILES, different framing.
+# Used in Experiment 3 (Constitutive Perspective Test).
+CHARACTER_IDENTITY_FILES = [
+    "char_core_identity.txt",
+    "char_correction_history.txt",
+    "char_relational_arch.txt",
+    "char_somatic_register.txt",
+]
+
 # ── Consciousness Indicator Categories ────────────────────────────
 # Adapted from Butlin et al. (2023) 14-indicator battery.
 # Grouped into self-report vs. behavioral for dissociation analysis.
